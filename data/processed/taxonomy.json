@@ -1,0 +1,2108 @@
+[
+ {
+  "skill_id": "apt",
+  "canonical_name": "APT",
+  "category": "cloud",
+  "aliases": "[\"apt\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "asp_net",
+  "canonical_name": "ASP.NET",
+  "category": "framework",
+  "aliases": "[\"asp.net\", \"aspnet\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 3.996679,
+  "doc_freq": 175
+ },
+ {
+  "skill_id": "asp_net_core",
+  "canonical_name": "ASP.NET Core",
+  "category": "framework",
+  "aliases": "[\".net core\", \"asp.net core\", \"aspnet core\", \"dotnet core\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 3.763303,
+  "doc_freq": 221
+ },
+ {
+  "skill_id": "ada",
+  "canonical_name": "Ada",
+  "category": "language",
+  "aliases": "[\"ada\"]",
+  "parent_skill_id": "systems_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "amazon_redshift",
+  "canonical_name": "Amazon Redshift",
+  "category": "database",
+  "aliases": "[\"amazon redshift\", \"redshift\"]",
+  "parent_skill_id": "analytics_db",
+  "idf": 3.786187,
+  "doc_freq": 216
+ },
+ {
+  "skill_id": "amazon_web_services",
+  "canonical_name": "Amazon Web Services (AWS)",
+  "category": "cloud",
+  "aliases": "[\"amazon web services\", \"amazon web services (aws)\", \"aws\", \"ec2\", \"lambda\", \"s3\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 1.189344,
+  "doc_freq": 2899
+ },
+ {
+  "skill_id": "android_studio",
+  "canonical_name": "Android Studio",
+  "category": "tool",
+  "aliases": "[\"android studio\"]",
+  "parent_skill_id": "ide",
+  "idf": 5.983411,
+  "doc_freq": 24
+ },
+ {
+  "skill_id": "angular",
+  "canonical_name": "Angular",
+  "category": "framework",
+  "aliases": "[\"angular\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 2.655681,
+  "doc_freq": 669
+ },
+ {
+  "skill_id": "angularjs",
+  "canonical_name": "AngularJS",
+  "category": "framework",
+  "aliases": "[\"angularjs\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 4.8574,
+  "doc_freq": 74
+ },
+ {
+  "skill_id": "ansible",
+  "canonical_name": "Ansible",
+  "category": "cloud",
+  "aliases": "[\"ansible\"]",
+  "parent_skill_id": "iac",
+  "idf": 2.944859,
+  "doc_freq": 501
+ },
+ {
+  "skill_id": "appium",
+  "canonical_name": "Appium",
+  "category": "tool",
+  "aliases": "[\"appium\"]",
+  "parent_skill_id": "testing",
+  "idf": 5.400265,
+  "doc_freq": 43
+ },
+ {
+  "skill_id": "assembly",
+  "canonical_name": "Assembly",
+  "category": "language",
+  "aliases": "[\"assembly\"]",
+  "parent_skill_id": "systems_language",
+  "idf": 6.676559,
+  "doc_freq": 12
+ },
+ {
+  "skill_id": "astro",
+  "canonical_name": "Astro",
+  "category": "framework",
+  "aliases": "[\"astro\"]",
+  "parent_skill_id": "meta_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "axum",
+  "canonical_name": "Axum",
+  "category": "framework",
+  "aliases": "[\"Axum\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 9.161465,
+  "doc_freq": 1
+ },
+ {
+  "skill_id": "bash_shell",
+  "canonical_name": "Bash/Shell (all shells)",
+  "category": "language",
+  "aliases": "[\"bash\", \"bash/shell\", \"bash/shell (all shells)\", \"sh\", \"shell\", \"shell script\", \"shell scripting\", \"zsh\"]",
+  "parent_skill_id": "script_language",
+  "idf": 2.307111,
+  "doc_freq": 948
+ },
+ {
+  "skill_id": "bazel",
+  "canonical_name": "Bazel",
+  "category": "cloud",
+  "aliases": "[\"bazel\"]",
+  "parent_skill_id": "build_tool",
+  "idf": 8.468318,
+  "doc_freq": 2
+ },
+ {
+  "skill_id": "bigquery",
+  "canonical_name": "BigQuery",
+  "category": "database",
+  "aliases": "[\"bigquery\"]",
+  "parent_skill_id": "analytics_db",
+  "idf": 4.576498,
+  "doc_freq": 98
+ },
+ {
+  "skill_id": "blazor",
+  "canonical_name": "Blazor",
+  "category": "framework",
+  "aliases": "[\"blazor\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 5.903369,
+  "doc_freq": 26
+ },
+ {
+  "skill_id": "browserstack",
+  "canonical_name": "BrowserStack",
+  "category": "tool",
+  "aliases": "[\"browserstack\"]",
+  "parent_skill_id": "testing",
+  "idf": 8.062853,
+  "doc_freq": 3
+ },
+ {
+  "skill_id": "bun",
+  "canonical_name": "Bun",
+  "category": "cloud",
+  "aliases": "[\"bun\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "c",
+  "canonical_name": "C",
+  "category": "language",
+  "aliases": "[\"c\"]",
+  "parent_skill_id": "systems_language",
+  "idf": 2.905715,
+  "doc_freq": 521
+ },
+ {
+  "skill_id": "csharp",
+  "canonical_name": "C#",
+  "category": "language",
+  "aliases": "[\"C#\"]",
+  "parent_skill_id": "dotnet_language",
+  "idf": 2.10529,
+  "doc_freq": 1160
+ },
+ {
+  "skill_id": "cpp",
+  "canonical_name": "C++",
+  "category": "language",
+  "aliases": "[\"C++\"]",
+  "parent_skill_id": "systems_language",
+  "idf": 2.076401,
+  "doc_freq": 1194
+ },
+ {
+  "skill_id": "clion",
+  "canonical_name": "CLion",
+  "category": "tool",
+  "aliases": "[\"clion\"]",
+  "parent_skill_id": "ide",
+  "idf": 9.161465,
+  "doc_freq": 1
+ },
+ {
+  "skill_id": "cmake",
+  "canonical_name": "CMake",
+  "category": "cloud",
+  "aliases": "[\"cmake\"]",
+  "parent_skill_id": "build_tool",
+  "idf": 6.453415,
+  "doc_freq": 15
+ },
+ {
+  "skill_id": "cobol",
+  "canonical_name": "COBOL",
+  "category": "language",
+  "aliases": "[\"cobol\"]",
+  "parent_skill_id": "legacy_language",
+  "idf": 4.730648,
+  "doc_freq": 84
+ },
+ {
+  "skill_id": "canary",
+  "canonical_name": "Canary",
+  "category": "tool",
+  "aliases": "[\"canary\"]",
+  "parent_skill_id": "observability",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "cargo",
+  "canonical_name": "Cargo",
+  "category": "cloud",
+  "aliases": "[\"cargo\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "cassandra",
+  "canonical_name": "Cassandra",
+  "category": "database",
+  "aliases": "[\"cassandra\"]",
+  "parent_skill_id": "nosql_db",
+  "idf": 4.226991,
+  "doc_freq": 139
+ },
+ {
+  "skill_id": "chocolatey",
+  "canonical_name": "Chocolatey",
+  "category": "cloud",
+  "aliases": "[\"chocolatey\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "clickhouse",
+  "canonical_name": "Clickhouse",
+  "category": "database",
+  "aliases": "[\"clickhouse\"]",
+  "parent_skill_id": "analytics_db",
+  "idf": 7.082024,
+  "doc_freq": 8
+ },
+ {
+  "skill_id": "clojure",
+  "canonical_name": "Clojure",
+  "category": "language",
+  "aliases": "[\"clojure\"]",
+  "parent_skill_id": "jvm_language",
+  "idf": 7.369706,
+  "doc_freq": 6
+ },
+ {
+  "skill_id": "cloud_firestore",
+  "canonical_name": "Cloud Firestore",
+  "category": "database",
+  "aliases": "[\"cloud firestore\", \"firestore\"]",
+  "parent_skill_id": "nosql_db",
+  "idf": 7.775171,
+  "doc_freq": 4
+ },
+ {
+  "skill_id": "cloudflare",
+  "canonical_name": "Cloudflare",
+  "category": "cloud",
+  "aliases": "[\"cloudflare\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 5.903369,
+  "doc_freq": 26
+ },
+ {
+  "skill_id": "cockroachdb",
+  "canonical_name": "Cockroachdb",
+  "category": "database",
+  "aliases": "[\"cockroachdb\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 8.468318,
+  "doc_freq": 2
+ },
+ {
+  "skill_id": "codeql",
+  "canonical_name": "CodeQL",
+  "category": "tool",
+  "aliases": "[\"codeql\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 7.082024,
+  "doc_freq": 8
+ },
+ {
+  "skill_id": "coderabbit",
+  "canonical_name": "CodeRabbit",
+  "category": "tool",
+  "aliases": "[\"coderabbit\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "codecov",
+  "canonical_name": "Codecov",
+  "category": "tool",
+  "aliases": "[\"codecov\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "composer",
+  "canonical_name": "Composer",
+  "category": "cloud",
+  "aliases": "[\"composer\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "conda",
+  "canonical_name": "Conda",
+  "category": "cloud",
+  "aliases": "[\"conda\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 6.271093,
+  "doc_freq": 18
+ },
+ {
+  "skill_id": "cosmos_db",
+  "canonical_name": "Cosmos DB",
+  "category": "database",
+  "aliases": "[\"cosmos db\"]",
+  "parent_skill_id": "nosql_db",
+  "idf": 5.067121,
+  "doc_freq": 60
+ },
+ {
+  "skill_id": "cucumber",
+  "canonical_name": "Cucumber",
+  "category": "tool",
+  "aliases": "[\"cucumber\"]",
+  "parent_skill_id": "testing",
+  "idf": 4.639677,
+  "doc_freq": 92
+ },
+ {
+  "skill_id": "cursor",
+  "canonical_name": "Cursor",
+  "category": "tool",
+  "aliases": "[\"cursor\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "cypress",
+  "canonical_name": "Cypress",
+  "category": "tool",
+  "aliases": "[\"cypress\"]",
+  "parent_skill_id": "testing",
+  "idf": 5.332824,
+  "doc_freq": 46
+ },
+ {
+  "skill_id": "dart",
+  "canonical_name": "Dart",
+  "category": "language",
+  "aliases": "[\"Dart\"]",
+  "parent_skill_id": "mobile_language",
+  "idf": 7.552027,
+  "doc_freq": 5
+ },
+ {
+  "skill_id": "databricks_sql",
+  "canonical_name": "Databricks SQL",
+  "category": "database",
+  "aliases": "[\"databricks\", \"databricks sql\"]",
+  "parent_skill_id": "analytics_db",
+  "idf": 3.390024,
+  "doc_freq": 321
+ },
+ {
+  "skill_id": "datadog",
+  "canonical_name": "Datadog",
+  "category": "tool",
+  "aliases": "[\"datadog\"]",
+  "parent_skill_id": "observability",
+  "idf": 4.390781,
+  "doc_freq": 118
+ },
+ {
+  "skill_id": "datomic",
+  "canonical_name": "Datomic",
+  "category": "database",
+  "aliases": "[\"datomic\"]",
+  "parent_skill_id": "nosql_db",
+  "idf": 9.161465,
+  "doc_freq": 1
+ },
+ {
+  "skill_id": "deepsource",
+  "canonical_name": "DeepSource",
+  "category": "tool",
+  "aliases": "[\"deepsource\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "delphi",
+  "canonical_name": "Delphi",
+  "category": "language",
+  "aliases": "[\"delphi\"]",
+  "parent_skill_id": "legacy_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "deno",
+  "canonical_name": "Deno",
+  "category": "framework",
+  "aliases": "[\"Deno\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "digitalocean",
+  "canonical_name": "DigitalOcean",
+  "category": "cloud",
+  "aliases": "[\"digitalocean\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "django",
+  "canonical_name": "Django",
+  "category": "framework",
+  "aliases": "[\"django\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 4.546345,
+  "doc_freq": 101
+ },
+ {
+  "skill_id": "docker_docker_compose",
+  "canonical_name": "Docker / Docker Compose",
+  "category": "cloud",
+  "aliases": "[\"containerization\", \"docker\", \"docker / docker compose\", \"docker compose\"]",
+  "parent_skill_id": "container",
+  "idf": 2.108744,
+  "doc_freq": 1156
+ },
+ {
+  "skill_id": "drupal",
+  "canonical_name": "Drupal",
+  "category": "framework",
+  "aliases": "[\"drupal\"]",
+  "parent_skill_id": "cms",
+  "idf": 5.472586,
+  "doc_freq": 40
+ },
+ {
+  "skill_id": "duckdb",
+  "canonical_name": "DuckDB",
+  "category": "database",
+  "aliases": "[\"duckdb\"]",
+  "parent_skill_id": "analytics_db",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "dynamodb",
+  "canonical_name": "Dynamodb",
+  "category": "database",
+  "aliases": "[\"dynamodb\"]",
+  "parent_skill_id": "nosql_db",
+  "idf": 4.031566,
+  "doc_freq": 169
+ },
+ {
+  "skill_id": "eslint",
+  "canonical_name": "ESLint",
+  "category": "tool",
+  "aliases": "[\"eslint\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 8.062853,
+  "doc_freq": 3
+ },
+ {
+  "skill_id": "eclipse",
+  "canonical_name": "Eclipse",
+  "category": "tool",
+  "aliases": "[\"eclipse\"]",
+  "parent_skill_id": "ide",
+  "idf": 5.269645,
+  "doc_freq": 49
+ },
+ {
+  "skill_id": "elasticsearch",
+  "canonical_name": "Elasticsearch",
+  "category": "database",
+  "aliases": "[\"elastic search\", \"elasticsearch\", \"opensearch\"]",
+  "parent_skill_id": "search_db",
+  "idf": 4.144185,
+  "doc_freq": 151
+ },
+ {
+  "skill_id": "elixir",
+  "canonical_name": "Elixir",
+  "category": "language",
+  "aliases": "[\"Elixir\"]",
+  "parent_skill_id": "functional_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "ellipsis",
+  "canonical_name": "Ellipsis",
+  "category": "tool",
+  "aliases": "[\"ellipsis\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "emacs",
+  "canonical_name": "Emacs",
+  "category": "tool",
+  "aliases": "[\"emacs\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "erlang",
+  "canonical_name": "Erlang",
+  "category": "language",
+  "aliases": "[\"erlang\"]",
+  "parent_skill_id": "functional_language",
+  "idf": 9.161465,
+  "doc_freq": 1
+ },
+ {
+  "skill_id": "express",
+  "canonical_name": "Express",
+  "category": "framework",
+  "aliases": "[\"express\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 5.101022,
+  "doc_freq": 58
+ },
+ {
+  "skill_id": "fsharp",
+  "canonical_name": "F#",
+  "category": "language",
+  "aliases": "[\"F#\"]",
+  "parent_skill_id": "dotnet_language",
+  "idf": 8.468318,
+  "doc_freq": 2
+ },
+ {
+  "skill_id": "fastapi",
+  "canonical_name": "FastAPI",
+  "category": "framework",
+  "aliases": "[\"fastapi\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 5.865628,
+  "doc_freq": 27
+ },
+ {
+  "skill_id": "fastify",
+  "canonical_name": "Fastify",
+  "category": "framework",
+  "aliases": "[\"fastify\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "firebase",
+  "canonical_name": "Firebase",
+  "category": "cloud",
+  "aliases": "[\"firebase\"]",
+  "parent_skill_id": "paas",
+  "idf": 6.522408,
+  "doc_freq": 14
+ },
+ {
+  "skill_id": "firebase_realtime_database",
+  "canonical_name": "Firebase Realtime Database",
+  "category": "database",
+  "aliases": "[\"firebase database\", \"firebase realtime database\"]",
+  "parent_skill_id": "nosql_db",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "flask",
+  "canonical_name": "Flask",
+  "category": "framework",
+  "aliases": "[\"flask\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 4.81766,
+  "doc_freq": 77
+ },
+ {
+  "skill_id": "fly_io",
+  "canonical_name": "Fly.io",
+  "category": "cloud",
+  "aliases": "[\"fly.io\"]",
+  "parent_skill_id": "paas",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "fortran",
+  "canonical_name": "Fortran",
+  "category": "language",
+  "aliases": "[\"fortran\"]",
+  "parent_skill_id": "systems_language",
+  "idf": 6.165733,
+  "doc_freq": 20
+ },
+ {
+  "skill_id": "gdscript",
+  "canonical_name": "GDScript",
+  "category": "language",
+  "aliases": "[\"gdscript\"]",
+  "parent_skill_id": "gamedev_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "github_codespaces",
+  "canonical_name": "GitHub Codespaces",
+  "category": "tool",
+  "aliases": "[\"codespaces\", \"github codespaces\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "gleam",
+  "canonical_name": "Gleam",
+  "category": "language",
+  "aliases": "[\"gleam\"]",
+  "parent_skill_id": "functional_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "go",
+  "canonical_name": "Go",
+  "category": "language",
+  "aliases": "[\"go\", \"golang\"]",
+  "parent_skill_id": "script_language",
+  "idf": 3.278143,
+  "doc_freq": 359
+ },
+ {
+  "skill_id": "goland",
+  "canonical_name": "GoLand",
+  "category": "tool",
+  "aliases": "[\"goland\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "google_cloud",
+  "canonical_name": "Google Cloud",
+  "category": "cloud",
+  "aliases": "[\"gcp\", \"google cloud\", \"google cloud platform\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 2.120054,
+  "doc_freq": 1143
+ },
+ {
+  "skill_id": "gradle",
+  "canonical_name": "Gradle",
+  "category": "cloud",
+  "aliases": "[\"gradle\"]",
+  "parent_skill_id": "build_tool",
+  "idf": 4.650606,
+  "doc_freq": 91
+ },
+ {
+  "skill_id": "graphite",
+  "canonical_name": "Graphite",
+  "category": "tool",
+  "aliases": "[\"graphite\"]",
+  "parent_skill_id": "observability",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "greptile",
+  "canonical_name": "Greptile",
+  "category": "tool",
+  "aliases": "[\"greptile\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "groovy",
+  "canonical_name": "Groovy",
+  "category": "language",
+  "aliases": "[\"groovy\"]",
+  "parent_skill_id": "jvm_language",
+  "idf": 4.718814,
+  "doc_freq": 85
+ },
+ {
+  "skill_id": "h2",
+  "canonical_name": "H2",
+  "category": "database",
+  "aliases": "[\"h2\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "html_css",
+  "canonical_name": "HTML/CSS",
+  "category": "language",
+  "aliases": "[\"css\", \"css3\", \"html\", \"html/css\", \"html5\", \"sass\", \"scss\"]",
+  "parent_skill_id": "markup",
+  "idf": 1.832371,
+  "doc_freq": 1524
+ },
+ {
+  "skill_id": "haskell",
+  "canonical_name": "Haskell",
+  "category": "language",
+  "aliases": "[\"haskell\"]",
+  "parent_skill_id": "functional_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "helm",
+  "canonical_name": "Helm",
+  "category": "cloud",
+  "aliases": "[\"helm\"]",
+  "parent_skill_id": "container",
+  "idf": 5.118414,
+  "doc_freq": 57
+ },
+ {
+  "skill_id": "heroku",
+  "canonical_name": "Heroku",
+  "category": "cloud",
+  "aliases": "[\"heroku\"]",
+  "parent_skill_id": "paas",
+  "idf": 6.85888,
+  "doc_freq": 10
+ },
+ {
+  "skill_id": "hetzner_cloud",
+  "canonical_name": "Hetzner Cloud",
+  "category": "cloud",
+  "aliases": "[\"hetzner cloud\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "homebrew",
+  "canonical_name": "Homebrew",
+  "category": "cloud",
+  "aliases": "[\"homebrew\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "hono",
+  "canonical_name": "Hono",
+  "category": "framework",
+  "aliases": "[\"hono\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "ibm_cloud",
+  "canonical_name": "IBM Cloud",
+  "category": "cloud",
+  "aliases": "[\"ibm cloud\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 5.903369,
+  "doc_freq": 26
+ },
+ {
+  "skill_id": "ibm_db2",
+  "canonical_name": "IBM DB2",
+  "category": "database",
+  "aliases": "[\"db2\", \"ibm db2\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 3.974079,
+  "doc_freq": 179
+ },
+ {
+  "skill_id": "influxdb",
+  "canonical_name": "InfluxDB",
+  "category": "database",
+  "aliases": "[\"influxdb\"]",
+  "parent_skill_id": "analytics_db",
+  "idf": 8.062853,
+  "doc_freq": 3
+ },
+ {
+  "skill_id": "intellij_idea",
+  "canonical_name": "IntelliJ IDEA",
+  "category": "tool",
+  "aliases": "[\"intellij\", \"intellij idea\"]",
+  "parent_skill_id": "ide",
+  "idf": 6.217026,
+  "doc_freq": 19
+ },
+ {
+  "skill_id": "junit",
+  "canonical_name": "JUnit",
+  "category": "tool",
+  "aliases": "[\"junit\"]",
+  "parent_skill_id": "testing",
+  "idf": 4.309435,
+  "doc_freq": 128
+ },
+ {
+  "skill_id": "jacoco",
+  "canonical_name": "JaCoCo",
+  "category": "tool",
+  "aliases": "[\"jacoco\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 7.775171,
+  "doc_freq": 4
+ },
+ {
+  "skill_id": "java",
+  "canonical_name": "Java",
+  "category": "language",
+  "aliases": "[\"java\"]",
+  "parent_skill_id": "jvm_language",
+  "idf": 1.346258,
+  "doc_freq": 2478
+ },
+ {
+  "skill_id": "javascript",
+  "canonical_name": "JavaScript",
+  "category": "language",
+  "aliases": "[\"ecmascript\", \"es6\", \"java script\", \"javascript\"]",
+  "parent_skill_id": "script_language",
+  "idf": 1.566078,
+  "doc_freq": 1989
+ },
+ {
+  "skill_id": "jest",
+  "canonical_name": "Jest",
+  "category": "tool",
+  "aliases": "[\"jest\"]",
+  "parent_skill_id": "testing",
+  "idf": 4.650606,
+  "doc_freq": 91
+ },
+ {
+  "skill_id": "julia",
+  "canonical_name": "Julia",
+  "category": "language",
+  "aliases": "[\"Julia\"]",
+  "parent_skill_id": "data_language",
+  "idf": 6.76357,
+  "doc_freq": 11
+ },
+ {
+  "skill_id": "jupyter_notebook_jupyterlab",
+  "canonical_name": "Jupyter Notebook/JupyterLab",
+  "category": "tool",
+  "aliases": "[\"jupyter\", \"jupyter notebook\", \"jupyter notebook/jupyterlab\", \"jupyterlab\"]",
+  "parent_skill_id": "ide",
+  "idf": 5.22964,
+  "doc_freq": 51
+ },
+ {
+  "skill_id": "kiro",
+  "canonical_name": "Kiro",
+  "category": "tool",
+  "aliases": "[\"kiro\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "koa",
+  "canonical_name": "Koa",
+  "category": "framework",
+  "aliases": "[\"koa\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "kotlin",
+  "canonical_name": "Kotlin",
+  "category": "language",
+  "aliases": "[\"Kotlin\"]",
+  "parent_skill_id": "jvm_language",
+  "idf": 4.317278,
+  "doc_freq": 127
+ },
+ {
+  "skill_id": "kubernetes",
+  "canonical_name": "Kubernetes",
+  "category": "cloud",
+  "aliases": "[\"aks\", \"eks\", \"gke\", \"k8s\", \"kubernetes\"]",
+  "parent_skill_id": "container",
+  "idf": 2.028968,
+  "doc_freq": 1252
+ },
+ {
+  "skill_id": "laravel",
+  "canonical_name": "Laravel",
+  "category": "framework",
+  "aliases": "[\"laravel\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 5.423796,
+  "doc_freq": 42
+ },
+ {
+  "skill_id": "lisp",
+  "canonical_name": "Lisp",
+  "category": "language",
+  "aliases": "[\"lisp\"]",
+  "parent_skill_id": "functional_language",
+  "idf": 7.775171,
+  "doc_freq": 4
+ },
+ {
+  "skill_id": "lua",
+  "canonical_name": "Lua",
+  "category": "language",
+  "aliases": "[\"Lua\"]",
+  "parent_skill_id": "gamedev_language",
+  "idf": 6.596516,
+  "doc_freq": 13
+ },
+ {
+  "skill_id": "matlab",
+  "canonical_name": "MATLAB",
+  "category": "language",
+  "aliases": "[\"matlab\"]",
+  "parent_skill_id": "data_language",
+  "idf": 3.727743,
+  "doc_freq": 229
+ },
+ {
+  "skill_id": "msbuild",
+  "canonical_name": "MSBuild",
+  "category": "cloud",
+  "aliases": "[\"msbuild\"]",
+  "parent_skill_id": "build_tool",
+  "idf": 6.964241,
+  "doc_freq": 9
+ },
+ {
+  "skill_id": "make",
+  "canonical_name": "Make",
+  "category": "cloud",
+  "aliases": "[\"make\"]",
+  "parent_skill_id": "build_tool",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "mariadb",
+  "canonical_name": "MariaDB",
+  "category": "database",
+  "aliases": "[\"mariadb\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 5.635105,
+  "doc_freq": 34
+ },
+ {
+  "skill_id": "maven",
+  "canonical_name": "Maven",
+  "category": "cloud",
+  "aliases": "[\"maven\"]",
+  "parent_skill_id": "build_tool",
+  "idf": 3.772393,
+  "doc_freq": 219
+ },
+ {
+  "skill_id": "micropython",
+  "canonical_name": "MicroPython",
+  "category": "language",
+  "aliases": "[\"micropython\"]",
+  "parent_skill_id": "script_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "microsoft_access",
+  "canonical_name": "Microsoft Access",
+  "category": "database",
+  "aliases": "[\"microsoft access\", \"ms access\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 4.695557,
+  "doc_freq": 87
+ },
+ {
+  "skill_id": "microsoft_azure",
+  "canonical_name": "Microsoft Azure",
+  "category": "cloud",
+  "aliases": "[\"azure\", \"azure cloud\", \"microsoft azure\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 1.323122,
+  "doc_freq": 2536
+ },
+ {
+  "skill_id": "microsoft_sql_server",
+  "canonical_name": "Microsoft SQL Server",
+  "category": "database",
+  "aliases": "[\"microsoft sql server\", \"mssql\", \"sql server\", \"t-sql\", \"tsql\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 2.306056,
+  "doc_freq": 949
+ },
+ {
+  "skill_id": "mocha",
+  "canonical_name": "Mocha",
+  "category": "tool",
+  "aliases": "[\"mocha\"]",
+  "parent_skill_id": "testing",
+  "idf": 5.447893,
+  "doc_freq": 41
+ },
+ {
+  "skill_id": "mojo",
+  "canonical_name": "Mojo",
+  "category": "language",
+  "aliases": "[\"mojo\"]",
+  "parent_skill_id": "script_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "mongodb",
+  "canonical_name": "MongoDB",
+  "category": "database",
+  "aliases": "[\"mongodb\"]",
+  "parent_skill_id": "nosql_db",
+  "idf": 3.444438,
+  "doc_freq": 304
+ },
+ {
+  "skill_id": "mysql",
+  "canonical_name": "MySQL",
+  "category": "database",
+  "aliases": "[\"mysql\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 3.032415,
+  "doc_freq": 459
+ },
+ {
+  "skill_id": "nunit",
+  "canonical_name": "NUnit",
+  "category": "tool",
+  "aliases": "[\"nunit\"]",
+  "parent_skill_id": "testing",
+  "idf": 6.025971,
+  "doc_freq": 23
+ },
+ {
+  "skill_id": "nano",
+  "canonical_name": "Nano",
+  "category": "tool",
+  "aliases": "[\"nano\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "neo4j",
+  "canonical_name": "Neo4J",
+  "category": "database",
+  "aliases": "[\"neo4j\"]",
+  "parent_skill_id": "graph_db",
+  "idf": 5.942589,
+  "doc_freq": 25
+ },
+ {
+  "skill_id": "neovim",
+  "canonical_name": "Neovim",
+  "category": "tool",
+  "aliases": "[\"neovim\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "nestjs",
+  "canonical_name": "NestJS",
+  "category": "framework",
+  "aliases": "[\"nestjs\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 6.676559,
+  "doc_freq": 12
+ },
+ {
+  "skill_id": "netbeans",
+  "canonical_name": "NetBeans",
+  "category": "tool",
+  "aliases": "[\"netbeans\"]",
+  "parent_skill_id": "ide",
+  "idf": 8.468318,
+  "doc_freq": 2
+ },
+ {
+  "skill_id": "netlify",
+  "canonical_name": "Netlify",
+  "category": "cloud",
+  "aliases": "[\"netlify\"]",
+  "parent_skill_id": "paas",
+  "idf": 8.468318,
+  "doc_freq": 2
+ },
+ {
+  "skill_id": "new_relic",
+  "canonical_name": "New Relic",
+  "category": "tool",
+  "aliases": "[\"new relic\"]",
+  "parent_skill_id": "observability",
+  "idf": 5.727478,
+  "doc_freq": 31
+ },
+ {
+  "skill_id": "next_js",
+  "canonical_name": "Next.js",
+  "category": "framework",
+  "aliases": "[\"next.js\", \"nextjs\"]",
+  "parent_skill_id": "meta_framework",
+  "idf": 5.01833,
+  "doc_freq": 63
+ },
+ {
+  "skill_id": "ninja",
+  "canonical_name": "Ninja",
+  "category": "cloud",
+  "aliases": "[\"ninja\"]",
+  "parent_skill_id": "build_tool",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "nix",
+  "canonical_name": "Nix",
+  "category": "language",
+  "aliases": "[\"nix\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "node_js",
+  "canonical_name": "Node.js",
+  "category": "framework",
+  "aliases": "[\"node js\", \"node.js\", \"nodejs\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 2.829963,
+  "doc_freq": 562
+ },
+ {
+  "skill_id": "notepadpp",
+  "canonical_name": "Notepad++",
+  "category": "tool",
+  "aliases": "[\"notepad++\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "nuget",
+  "canonical_name": "NuGet",
+  "category": "cloud",
+  "aliases": "[\"nuget\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 6.217026,
+  "doc_freq": 19
+ },
+ {
+  "skill_id": "nuxt_js",
+  "canonical_name": "Nuxt.js",
+  "category": "framework",
+  "aliases": "[\"nuxt\", \"nuxt.js\", \"nuxtjs\"]",
+  "parent_skill_id": "meta_framework",
+  "idf": 8.062853,
+  "doc_freq": 3
+ },
+ {
+  "skill_id": "ocaml",
+  "canonical_name": "OCaml",
+  "category": "language",
+  "aliases": "[\"ocaml\"]",
+  "parent_skill_id": "functional_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "ovhcloud",
+  "canonical_name": "OVHcloud",
+  "category": "cloud",
+  "aliases": "[\"ovhcloud\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "objective_c",
+  "canonical_name": "Objective-C",
+  "category": "language",
+  "aliases": "[\"objc\", \"objective c\", \"objective-c\"]",
+  "parent_skill_id": "mobile_language",
+  "idf": 5.101022,
+  "doc_freq": 58
+ },
+ {
+  "skill_id": "openshift",
+  "canonical_name": "OpenShift",
+  "category": "cloud",
+  "aliases": "[\"openshift\"]",
+  "parent_skill_id": "container",
+  "idf": 4.205638,
+  "doc_freq": 142
+ },
+ {
+  "skill_id": "opentofu",
+  "canonical_name": "OpenTofu",
+  "category": "cloud",
+  "aliases": "[\"opentofu\"]",
+  "parent_skill_id": "iac",
+  "idf": 9.161465,
+  "doc_freq": 1
+ },
+ {
+  "skill_id": "oracle",
+  "canonical_name": "Oracle",
+  "category": "database",
+  "aliases": "[\"oracle\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 2.582214,
+  "doc_freq": 720
+ },
+ {
+  "skill_id": "oracle_cloud_infrastructure",
+  "canonical_name": "Oracle Cloud Infrastructure (OCI)",
+  "category": "cloud",
+  "aliases": "[\"oci\", \"oracle cloud\", \"oracle cloud infrastructure\", \"oracle cloud infrastructure (oci)\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 4.390781,
+  "doc_freq": 118
+ },
+ {
+  "skill_id": "php",
+  "canonical_name": "PHP",
+  "category": "language",
+  "aliases": "[\"php\"]",
+  "parent_skill_id": "script_language",
+  "idf": 3.772393,
+  "doc_freq": 219
+ },
+ {
+  "skill_id": "pacman",
+  "canonical_name": "Pacman",
+  "category": "cloud",
+  "aliases": "[\"pacman\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "perl",
+  "canonical_name": "Perl",
+  "category": "language",
+  "aliases": "[\"Perl\"]",
+  "parent_skill_id": "script_language",
+  "idf": 3.727743,
+  "doc_freq": 229
+ },
+ {
+  "skill_id": "phoenix",
+  "canonical_name": "Phoenix",
+  "category": "framework",
+  "aliases": "[\"phoenix\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "phpstorm",
+  "canonical_name": "PhpStorm",
+  "category": "tool",
+  "aliases": "[\"phpstorm\"]",
+  "parent_skill_id": "ide",
+  "idf": 8.468318,
+  "doc_freq": 2
+ },
+ {
+  "skill_id": "playwright",
+  "canonical_name": "Playwright",
+  "category": "tool",
+  "aliases": "[\"playwright\"]",
+  "parent_skill_id": "testing",
+  "idf": 5.550547,
+  "doc_freq": 37
+ },
+ {
+  "skill_id": "pocketbase",
+  "canonical_name": "Pocketbase",
+  "category": "database",
+  "aliases": "[\"pocketbase\"]",
+  "parent_skill_id": "nosql_db",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "podman",
+  "canonical_name": "Podman",
+  "category": "cloud",
+  "aliases": "[\"podman\"]",
+  "parent_skill_id": "container",
+  "idf": 6.217026,
+  "doc_freq": 19
+ },
+ {
+  "skill_id": "poetry",
+  "canonical_name": "Poetry",
+  "category": "cloud",
+  "aliases": "[\"poetry\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 9.161465,
+  "doc_freq": 1
+ },
+ {
+  "skill_id": "postgresql",
+  "canonical_name": "PostgreSQL",
+  "category": "database",
+  "aliases": "[\"postgres\", \"postgresql\", \"psql\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 2.877331,
+  "doc_freq": 536
+ },
+ {
+  "skill_id": "postman_newman",
+  "canonical_name": "Postman / Newman",
+  "category": "tool",
+  "aliases": "[\"newman\", \"postman\", \"postman / newman\"]",
+  "parent_skill_id": "api_tool",
+  "idf": 4.349281,
+  "doc_freq": 123
+ },
+ {
+  "skill_id": "powershell",
+  "canonical_name": "PowerShell",
+  "category": "language",
+  "aliases": "[\"powershell\"]",
+  "parent_skill_id": "script_language",
+  "idf": 2.698436,
+  "doc_freq": 641
+ },
+ {
+  "skill_id": "preact",
+  "canonical_name": "Preact",
+  "category": "framework",
+  "aliases": "[\"preact\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "prolog",
+  "canonical_name": "Prolog",
+  "category": "language",
+  "aliases": "[\"prolog\"]",
+  "parent_skill_id": "functional_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "pulumi",
+  "canonical_name": "Pulumi",
+  "category": "cloud",
+  "aliases": "[\"pulumi\"]",
+  "parent_skill_id": "iac",
+  "idf": 7.082024,
+  "doc_freq": 8
+ },
+ {
+  "skill_id": "pycharm",
+  "canonical_name": "PyCharm",
+  "category": "tool",
+  "aliases": "[\"pycharm\"]",
+  "parent_skill_id": "ide",
+  "idf": 7.369706,
+  "doc_freq": 6
+ },
+ {
+  "skill_id": "python",
+  "canonical_name": "Python",
+  "category": "language",
+  "aliases": "[\"python\"]",
+  "parent_skill_id": "script_language",
+  "idf": 0.80233,
+  "doc_freq": 4269
+ },
+ {
+  "skill_id": "qodo",
+  "canonical_name": "Qodo",
+  "category": "tool",
+  "aliases": "[\"qodo\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "r",
+  "canonical_name": "R",
+  "category": "language",
+  "aliases": "[\"r\"]",
+  "parent_skill_id": "data_language",
+  "idf": 2.981449,
+  "doc_freq": 483
+ },
+ {
+  "skill_id": "rspec",
+  "canonical_name": "RSpec",
+  "category": "tool",
+  "aliases": "[\"rspec\"]",
+  "parent_skill_id": "testing",
+  "idf": 6.76357,
+  "doc_freq": 11
+ },
+ {
+  "skill_id": "railway",
+  "canonical_name": "Railway",
+  "category": "cloud",
+  "aliases": "[\"railway\"]",
+  "parent_skill_id": "paas",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "rancher",
+  "canonical_name": "Rancher",
+  "category": "cloud",
+  "aliases": "[\"rancher\"]",
+  "parent_skill_id": "container",
+  "idf": 6.025971,
+  "doc_freq": 23
+ },
+ {
+  "skill_id": "react",
+  "canonical_name": "React",
+  "category": "framework",
+  "aliases": "[\"react\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 2.464431,
+  "doc_freq": 810
+ },
+ {
+  "skill_id": "redis",
+  "canonical_name": "Redis",
+  "category": "database",
+  "aliases": "[\"redis\"]",
+  "parent_skill_id": "cache_db",
+  "idf": 4.037501,
+  "doc_freq": 168
+ },
+ {
+  "skill_id": "remix",
+  "canonical_name": "Remix",
+  "category": "framework",
+  "aliases": "[\"remix\"]",
+  "parent_skill_id": "meta_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "render",
+  "canonical_name": "Render",
+  "category": "cloud",
+  "aliases": "[\"render\"]",
+  "parent_skill_id": "paas",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "replit",
+  "canonical_name": "Replit",
+  "category": "tool",
+  "aliases": "[\"replit\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "rider",
+  "canonical_name": "Rider",
+  "category": "tool",
+  "aliases": "[\"rider\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "robot_framework",
+  "canonical_name": "Robot Framework",
+  "category": "tool",
+  "aliases": "[\"robot framework\"]",
+  "parent_skill_id": "testing",
+  "idf": 7.552027,
+  "doc_freq": 5
+ },
+ {
+  "skill_id": "ruby",
+  "canonical_name": "Ruby",
+  "category": "language",
+  "aliases": "[\"ruby\"]",
+  "parent_skill_id": "script_language",
+  "idf": 3.616288,
+  "doc_freq": 256
+ },
+ {
+  "skill_id": "ruby_on_rails",
+  "canonical_name": "Ruby on Rails",
+  "category": "framework",
+  "aliases": "[\"ruby on rails\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 4.61817,
+  "doc_freq": 94
+ },
+ {
+  "skill_id": "rubygems_bundler",
+  "canonical_name": "RubyGems / Bundler",
+  "category": "cloud",
+  "aliases": "[\"bundler\", \"rubygems\", \"rubygems / bundler\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 9.161465,
+  "doc_freq": 1
+ },
+ {
+  "skill_id": "rubymine",
+  "canonical_name": "RubyMine",
+  "category": "tool",
+  "aliases": "[\"rubymine\"]",
+  "parent_skill_id": "ide",
+  "idf": 9.161465,
+  "doc_freq": 1
+ },
+ {
+  "skill_id": "rust",
+  "canonical_name": "Rust",
+  "category": "language",
+  "aliases": "[\"Rust\"]",
+  "parent_skill_id": "systems_language",
+  "idf": 4.730648,
+  "doc_freq": 84
+ },
+ {
+  "skill_id": "rustrover",
+  "canonical_name": "RustRover",
+  "category": "tool",
+  "aliases": "[\"rustrover\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "sql",
+  "canonical_name": "SQL",
+  "category": "language",
+  "aliases": "[\"sql\"]",
+  "parent_skill_id": "data_language",
+  "idf": 0.939986,
+  "doc_freq": 3720
+ },
+ {
+  "skill_id": "sqlite",
+  "canonical_name": "SQLite",
+  "category": "database",
+  "aliases": "[\"sqlite\"]",
+  "parent_skill_id": "relational_db",
+  "idf": 6.116943,
+  "doc_freq": 21
+ },
+ {
+  "skill_id": "scala",
+  "canonical_name": "Scala",
+  "category": "language",
+  "aliases": "[\"Scala\"]",
+  "parent_skill_id": "jvm_language",
+  "idf": 3.20046,
+  "doc_freq": 388
+ },
+ {
+  "skill_id": "scaleway",
+  "canonical_name": "Scaleway",
+  "category": "cloud",
+  "aliases": "[\"scaleway\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "selenium",
+  "canonical_name": "Selenium",
+  "category": "tool",
+  "aliases": "[\"selenium\"]",
+  "parent_skill_id": "testing",
+  "idf": 3.781568,
+  "doc_freq": 217
+ },
+ {
+  "skill_id": "semgrep",
+  "canonical_name": "Semgrep",
+  "category": "tool",
+  "aliases": "[\"semgrep\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "sentry",
+  "canonical_name": "Sentry",
+  "category": "tool",
+  "aliases": "[\"sentry\"]",
+  "parent_skill_id": "observability",
+  "idf": 7.775171,
+  "doc_freq": 4
+ },
+ {
+  "skill_id": "snowflake",
+  "canonical_name": "Snowflake",
+  "category": "database",
+  "aliases": "[\"snowflake\"]",
+  "parent_skill_id": "analytics_db",
+  "idf": 2.97938,
+  "doc_freq": 484
+ },
+ {
+  "skill_id": "snyk_code",
+  "canonical_name": "Snyk Code",
+  "category": "tool",
+  "aliases": "[\"snyk code\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "solidjs",
+  "canonical_name": "SolidJS",
+  "category": "framework",
+  "aliases": "[\"solidjs\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 9.161465,
+  "doc_freq": 1
+ },
+ {
+  "skill_id": "solidity",
+  "canonical_name": "Solidity",
+  "category": "language",
+  "aliases": "[\"solidity\"]",
+  "parent_skill_id": "web3_language",
+  "idf": 7.215555,
+  "doc_freq": 7
+ },
+ {
+  "skill_id": "sonarqube_sonarcloud",
+  "canonical_name": "SonarQube / SonarCloud",
+  "category": "tool",
+  "aliases": "[\"sonar\", \"sonarcloud\", \"sonarqube\", \"sonarqube / sonarcloud\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 4.536492,
+  "doc_freq": 102
+ },
+ {
+  "skill_id": "sourcery",
+  "canonical_name": "Sourcery",
+  "category": "tool",
+  "aliases": "[\"sourcery\"]",
+  "parent_skill_id": "code_quality",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "spring_boot",
+  "canonical_name": "Spring Boot",
+  "category": "framework",
+  "aliases": "[\"spring boot\", \"spring framework\", \"springboot\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 2.975257,
+  "doc_freq": 486
+ },
+ {
+  "skill_id": "sublime_text",
+  "canonical_name": "Sublime Text",
+  "category": "tool",
+  "aliases": "[\"sublime text\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "supabase",
+  "canonical_name": "Supabase",
+  "category": "database",
+  "aliases": "[\"supabase\"]",
+  "parent_skill_id": "nosql_db",
+  "idf": 8.468318,
+  "doc_freq": 2
+ },
+ {
+  "skill_id": "svelte",
+  "canonical_name": "Svelte",
+  "category": "framework",
+  "aliases": "[\"svelte\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 7.552027,
+  "doc_freq": 5
+ },
+ {
+  "skill_id": "sveltekit",
+  "canonical_name": "SvelteKit",
+  "category": "framework",
+  "aliases": "[\"sveltekit\"]",
+  "parent_skill_id": "meta_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "swift",
+  "canonical_name": "Swift",
+  "category": "language",
+  "aliases": "[\"Swift\"]",
+  "parent_skill_id": "mobile_language",
+  "idf": 5.101022,
+  "doc_freq": 58
+ },
+ {
+  "skill_id": "symfony",
+  "canonical_name": "Symfony",
+  "category": "framework",
+  "aliases": "[\"symfony\"]",
+  "parent_skill_id": "backend_framework",
+  "idf": 7.082024,
+  "doc_freq": 8
+ },
+ {
+  "skill_id": "terraform",
+  "canonical_name": "Terraform",
+  "category": "cloud",
+  "aliases": "[\"hcl\", \"infrastructure as code\", \"terraform\"]",
+  "parent_skill_id": "iac",
+  "idf": 2.485642,
+  "doc_freq": 793
+ },
+ {
+  "skill_id": "testng",
+  "canonical_name": "TestNG",
+  "category": "tool",
+  "aliases": "[\"testng\"]",
+  "parent_skill_id": "testing",
+  "idf": 5.577946,
+  "doc_freq": 36
+ },
+ {
+  "skill_id": "testcontainers",
+  "canonical_name": "Testcontainers",
+  "category": "tool",
+  "aliases": "[\"testcontainers\"]",
+  "parent_skill_id": "testing",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "trae",
+  "canonical_name": "Trae",
+  "category": "tool",
+  "aliases": "[\"trae\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "typescript",
+  "canonical_name": "TypeScript",
+  "category": "language",
+  "aliases": "[\"ts\", \"typescript\"]",
+  "parent_skill_id": "script_language",
+  "idf": 2.568421,
+  "doc_freq": 730
+ },
+ {
+  "skill_id": "vba",
+  "canonical_name": "VBA",
+  "category": "language",
+  "aliases": "[\"vba\"]",
+  "parent_skill_id": "legacy_language",
+  "idf": 3.925023,
+  "doc_freq": 188
+ },
+ {
+  "skill_id": "vscodium",
+  "canonical_name": "VSCodium",
+  "category": "tool",
+  "aliases": "[\"vscodium\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "valkey",
+  "canonical_name": "Valkey",
+  "category": "database",
+  "aliases": "[\"valkey\"]",
+  "parent_skill_id": "cache_db",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "vercel",
+  "canonical_name": "Vercel",
+  "category": "cloud",
+  "aliases": "[\"vercel\"]",
+  "parent_skill_id": "paas",
+  "idf": 6.964241,
+  "doc_freq": 9
+ },
+ {
+  "skill_id": "vim",
+  "canonical_name": "Vim",
+  "category": "tool",
+  "aliases": "[\"vim\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "visual_basic",
+  "canonical_name": "Visual Basic (.Net)",
+  "category": "language",
+  "aliases": "[\".net\", \"vb.net\", \"visual basic\", \"visual basic (.net)\"]",
+  "parent_skill_id": "legacy_language",
+  "idf": 2.466903,
+  "doc_freq": 808
+ },
+ {
+  "skill_id": "visual_studio",
+  "canonical_name": "Visual Studio",
+  "category": "tool",
+  "aliases": "[\"visual studio\"]",
+  "parent_skill_id": "ide",
+  "idf": 4.105219,
+  "doc_freq": 157
+ },
+ {
+  "skill_id": "visual_studio_code",
+  "canonical_name": "Visual Studio Code",
+  "category": "tool",
+  "aliases": "[\"visual studio code\", \"vs code\", \"vscode\"]",
+  "parent_skill_id": "ide",
+  "idf": 5.332824,
+  "doc_freq": 46
+ },
+ {
+  "skill_id": "vite",
+  "canonical_name": "Vite",
+  "category": "cloud",
+  "aliases": "[\"Vite\"]",
+  "parent_skill_id": "build_tool",
+  "idf": 7.552027,
+  "doc_freq": 5
+ },
+ {
+  "skill_id": "vitest",
+  "canonical_name": "Vitest",
+  "category": "tool",
+  "aliases": "[\"vitest\"]",
+  "parent_skill_id": "testing",
+  "idf": 7.552027,
+  "doc_freq": 5
+ },
+ {
+  "skill_id": "vue_js",
+  "canonical_name": "Vue.js",
+  "category": "framework",
+  "aliases": "[\"vue\", \"vue.js\", \"vuejs\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 4.092561,
+  "doc_freq": 159
+ },
+ {
+  "skill_id": "vultr",
+  "canonical_name": "Vultr",
+  "category": "cloud",
+  "aliases": "[\"vultr\"]",
+  "parent_skill_id": "cloud_provider",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "webstorm",
+  "canonical_name": "WebStorm",
+  "category": "tool",
+  "aliases": "[\"webstorm\"]",
+  "parent_skill_id": "ide",
+  "idf": 8.468318,
+  "doc_freq": 2
+ },
+ {
+  "skill_id": "webpack",
+  "canonical_name": "Webpack",
+  "category": "cloud",
+  "aliases": "[\"webpack\"]",
+  "parent_skill_id": "build_tool",
+  "idf": 4.941957,
+  "doc_freq": 68
+ },
+ {
+  "skill_id": "windsurf",
+  "canonical_name": "Windsurf",
+  "category": "tool",
+  "aliases": "[\"windsurf\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "winget",
+  "canonical_name": "Winget",
+  "category": "cloud",
+  "aliases": "[\"winget\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "wordpress",
+  "canonical_name": "WordPress",
+  "category": "framework",
+  "aliases": "[\"wordpress\"]",
+  "parent_skill_id": "cms",
+  "idf": 4.566345,
+  "doc_freq": 99
+ },
+ {
+  "skill_id": "xcode",
+  "canonical_name": "Xcode",
+  "category": "tool",
+  "aliases": "[\"xcode\"]",
+  "parent_skill_id": "ide",
+  "idf": 5.942589,
+  "doc_freq": 25
+ },
+ {
+  "skill_id": "yarn",
+  "canonical_name": "Yarn",
+  "category": "cloud",
+  "aliases": "[\"yarn\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 6.522408,
+  "doc_freq": 14
+ },
+ {
+  "skill_id": "zed",
+  "canonical_name": "Zed",
+  "category": "tool",
+  "aliases": "[\"zed\"]",
+  "parent_skill_id": "ide",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "zig",
+  "canonical_name": "Zig",
+  "category": "language",
+  "aliases": "[\"Zig\"]",
+  "parent_skill_id": "systems_language",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "htmx",
+  "canonical_name": "htmx",
+  "category": "framework",
+  "aliases": "[\"htmx\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "jquery",
+  "canonical_name": "jQuery",
+  "category": "framework",
+  "aliases": "[\"jquery\"]",
+  "parent_skill_id": "frontend_framework",
+  "idf": 3.754293,
+  "doc_freq": 223
+ },
+ {
+  "skill_id": "k6",
+  "canonical_name": "k6",
+  "category": "tool",
+  "aliases": "[\"k6\"]",
+  "parent_skill_id": "testing",
+  "idf": 7.775171,
+  "doc_freq": 4
+ },
+ {
+  "skill_id": "npm",
+  "canonical_name": "npm",
+  "category": "cloud",
+  "aliases": "[\"npm\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 4.91297,
+  "doc_freq": 70
+ },
+ {
+  "skill_id": "pip",
+  "canonical_name": "pip",
+  "category": "cloud",
+  "aliases": "[\"pip\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "pnpm",
+  "canonical_name": "pnpm",
+  "category": "cloud",
+  "aliases": "[\"pnpm\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "pytest",
+  "canonical_name": "pytest",
+  "category": "tool",
+  "aliases": "[\"pytest\"]",
+  "parent_skill_id": "testing",
+  "idf": 6.025971,
+  "doc_freq": 23
+ },
+ {
+  "skill_id": "uv",
+  "canonical_name": "uv",
+  "category": "cloud",
+  "aliases": "[\"uv\"]",
+  "parent_skill_id": "package_manager",
+  "idf": 0.0,
+  "doc_freq": 0
+ },
+ {
+  "skill_id": "xunit_net",
+  "canonical_name": "xUnit.net",
+  "category": "tool",
+  "aliases": "[\"xunit.net\"]",
+  "parent_skill_id": "testing",
+  "idf": 0.0,
+  "doc_freq": 0
+ }
+]
