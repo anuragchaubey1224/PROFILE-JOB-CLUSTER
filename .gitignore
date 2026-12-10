@@ -1,0 +1,9 @@
+# Raw corpora — 664 MB, re-downloadable
+data/raw/
+
+docs/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
