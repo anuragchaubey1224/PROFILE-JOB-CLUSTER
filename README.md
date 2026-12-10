@@ -165,6 +165,34 @@ algorithm.
 skills lets through a *Manufacturing Engineer* that mentions tooling. The fix is a
 title-side classifier rather than a threshold; not built here.
 
+**A thin posting looks like an easy one, and weak users absorb the error.** 25.6% of
+postings yield exactly 2 skills, and their seniority mix (66% senior) matches the rest
+of the corpus (70%) — they are ordinary jobs read badly. Low skill mass gives them a low
+`b_j`, and the reach gap sends low-`b_j` jobs to low-`θ` users, so a weak user's slate
+averages 2.28 extracted skills per job against a corpus mean of 4.72. Shrinking mass
+toward the corpus mean by evidence count was implemented and measured: it helps
+(2.28 → 2.59) but inverts the beginner/average offsets and costs `pool_recall@20`
+0.904 → 0.899, so it is not shipped. The real fix is upstream extraction.
+
+**Two scoring terms are weaker than their weights suggest.** `must_have_coverage`
+correlates **0.875** with `skill_match`, because 89% of extracted job skills are flagged
+must-have — so `beta_musthave`, the largest coefficient, partly pays twice for the same
+evidence. `preference_fit` correlates **0.016** with the final rank: the corpus records
+only remote/not, so it has nothing to separate. Both are weights waiting on data, not
+formula errors.
+
+**Every user-skill edge carries the same proficiency and evidence.** The schema stores
+them per *claim* — the point being that a verified Python claim and a stale Kubernetes
+one should differ — but this corpus has a single source that asks only "have you worked
+with this", so both are constants and cancel out downstream. The mechanism is built and
+inert until a second source exists.
+
+**Normalisation is transductive.** `_z` and `_unit` read population statistics, so a
+user's `θ` and archetype shift when the corpus around them changes — measured at 0.030
+sd on average when recomputed on half the corpus. Small, but it means a new signup
+cannot be scored without recomputing. Production form: fit the statistics on a reference
+snapshot and apply them; the formulas do not change.
+
 **65 postings (0.7%) carry no company** in the source data. They are kept rather than
 dropped, and the archetype axes that need company size fall back to a neutral 0.5.
 `selftest.py` asserts this stays under 2%.
