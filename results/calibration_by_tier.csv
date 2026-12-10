@@ -1,0 +1,4 @@
+tier,users,mean_theta,mean_bar_of_recs,offset,safe,target,stretch,pct_at_or_above,monotonic_ok
+beginner,207,-1.256,-1.52,-0.264,7.0,10.58,2.42,0.496,True
+average,190,0.003,-0.227,-0.229,5.0,11.0,4.0,0.492,True
+strong,203,1.102,1.0,-0.102,3.0,10.0,7.0,0.581,True

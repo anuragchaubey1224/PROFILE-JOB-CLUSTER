@@ -1,0 +1,6 @@
+,without clustering,with clustering,gain
+ANN queries per refresh,"1,000,000","2,000",500x
+refresh compute,16.7 min,2.0 s,500x
+stored candidate rows,"20,000,000","1,000,000",20.0x
+online work per request,"search 1,000,000 jobs","re-rank 1,500",667x
+cost of ONE new posting,"re-evaluate 1,000,000 users","compare 2,000 centroids",500x

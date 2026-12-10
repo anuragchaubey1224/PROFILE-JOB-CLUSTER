@@ -1,0 +1,5 @@
+method,n,n_clusters,n_roles,ami,ari
+Leiden L0,15489,58,41,0.0768,0.0276
+Louvain L0,15489,59,41,0.0706,0.0455
+Leiden L0 + KMeans L1,15489,198,41,0.1015,0.007
+KMeans only (flat),15489,202,41,0.0978,0.0079

@@ -1,0 +1,35 @@
+[taxonomy] 234 canonical skills from survey vocabulary
+[taxonomy] extracting over 123,842 postings ...
+    extracted 25,000 documents
+    extracted 50,000 documents
+    extracted 75,000 documents
+    extracted 100,000 documents
+[taxonomy] technical postings: 9,523 / 123,842 (7.7%)
+[taxonomy] skills demanded by >=1 posting: 156/234
+
+[taxonomy] wrote data/processed/taxonomy.json  (234 skills)
+[taxonomy] wrote data/processed/job_skills.parquet  (44,936 job-skill edges)
+
+--- most demanded (low idf = common) ---
+  Python                       df= 4,269  idf=0.802
+  SQL                          df= 3,720  idf=0.940
+  Amazon Web Services (AWS)    df= 2,899  idf=1.189
+  Microsoft Azure              df= 2,536  idf=1.323
+  Java                         df= 2,478  idf=1.346
+  JavaScript                   df= 1,989  idf=1.566
+  HTML/CSS                     df= 1,524  idf=1.832
+  Kubernetes                   df= 1,252  idf=2.029
+  C++                          df= 1,194  idf=2.076
+  C#                           df= 1,160  idf=2.105
+
+--- scarce but demanded (high idf, df>30) ---
+  New Relic                    df=    31  idf=5.727
+  MariaDB                      df=    34  idf=5.635
+  TestNG                       df=    36  idf=5.578
+  Playwright                   df=    37  idf=5.551
+  Drupal                       df=    40  idf=5.473
+  Mocha                        df=    41  idf=5.448
+  Laravel                      df=    42  idf=5.424
+  Appium                       df=    43  idf=5.400
+  Cypress                      df=    46  idf=5.333
+  Visual Studio Code           df=    46  idf=5.333

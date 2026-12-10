@@ -1,0 +1,7 @@
+stage,ms
+cluster lookup (Redis hash),0.1
+"fetch 3 pools (1,500 jobs, cached)",1.5
+hard filters (roaring bitmap),0.5
+"personal re-rank (1,500 items)",0.1
+"slate assembly (bands, MMR, company cap)",0.5
+TOTAL (p50 estimate),2.7

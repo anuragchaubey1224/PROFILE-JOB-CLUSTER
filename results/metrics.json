@@ -1,0 +1,42 @@
+{
+ "orgsize": {
+  "n": 10631,
+  "positive_rate": 0.5325933590443044,
+  "auc": 0.713516668054051,
+  "baseline_auc": 0.5,
+  "lift_over_chance": 0.213516668054051,
+  "coefficients": {
+   "risk_tolerance": 0.432,
+   "builder_0to1": 0.338,
+   "systems_scale": -0.252,
+   "algorithmic_depth": -0.197,
+   "product_sense": 0.191,
+   "research_depth": -0.096,
+   "theta": 0.046,
+   "process_maturity": -0.011,
+   "generalist_breadth": 0.003
+  },
+  "top_signal": "risk_tolerance",
+  "direction": "positive coefficient => predicts SMALL company"
+ },
+ "theta_sanity": {
+  "compensation": {
+   "n": 10475,
+   "spearman": 0.4194,
+   "held_out": true,
+   "note": ""
+  },
+  "professional years": {
+   "n": 14674,
+   "spearman": 0.9863,
+   "held_out": false,
+   "note": "INPUT to theta (weight 0.85) -- circular"
+  }
+ },
+ "ablation": {
+  "n_users": 150,
+  "top20_overlap": 0.9037,
+  "score_retained": 0.996
+ },
+ "runtime_s": 62.8
+}

@@ -1,0 +1,65 @@
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/numpy/lib/nanfunctions.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+[pipe] 15,556 users | 9,523 jobs | 234 skills
+
+[pipe] 1/6 theta, bar, archetypes
+       theta: mean 0.000 sd 1.000 | bar: mean 0.000 sd 1.000
+
+[pipe] 2/6 scorer
+       user-skill matrix (15556, 234), nnz 334,349 | sibling matrix nnz 3,030
+
+[pipe] 3/6 L0 graph communities
+[cluster] tripartite graph: 25,313 nodes (15,556 users + 9,523 jobs + 234 skills), 315,818 edges
+[cluster] Leiden: 136 communities, modularity 0.2312
+[cluster] Louvain (baseline): 137 communities
+ method  communities  disconnected  disconnected_pct  largest_share  seconds
+ Leiden          136             0               0.0         0.2560      1.6
+Louvain          137             0               0.0         0.2048      2.8
+
+[pipe] 4/6 L1 micro-clusters
+[cluster] L1: 248 micro-clusters | size min 1 median 72 max 142
+               method     n  n_clusters  n_roles    ami    ari
+            Leiden L0 15489          58       41 0.0768 0.0276
+           Louvain L0 15489          59       41 0.0706 0.0455
+Leiden L0 + KMeans L1 15489         248       41 0.0968 0.0068
+   KMeans only (flat) 15489         200       41 0.0970 0.0070
+
+[pipe] 5/6 pools and K sweep
+[pools] exhaustive top-20 for 60 users in 0.6s (10 ms/user)
+[pools] K=  99  best pool_recall@20=0.730  build 1.1s
+[pools] K= 248  best pool_recall@20=0.800  build 4.6s
+[pools] K= 845  best pool_recall@20=0.827  build 9.7s
+[pools] 248 pools x 500 jobs in 2.7s (92 clusters/s)
+       ablation: {'n_users': 60, 'top20_overlap': 0.8, 'score_retained': 0.9946}
+
+[pipe] 6/6 evaluation against held-out labels
+       OrgSize AUC 0.7064 (baseline 0.5, n=10631)
+       theta sanity: {'compensation': {'n': 10475, 'spearman': 0.2721}, 'professional years': {'n': 14674, 'spearman': 0.4474}}
+
+          users  mean_theta  mean_bar_of_recs  offset   safe  target  stretch  target_met
+tier                                                                                     
+beginner     14      -1.049            -1.471  -0.422  7.429    10.5    2.071       False
+average      27       0.020            -0.445  -0.465  5.000    11.0    4.000       False
+strong       19       1.301             0.986  -0.315  3.000    10.0    7.000       False
+
+[pipe] done in 34s -> results/

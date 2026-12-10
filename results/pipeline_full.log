@@ -1,0 +1,51 @@
+[pipe] 15,556 users | 9,523 jobs | 234 skills
+
+[pipe] 1/6 theta, bar, archetypes
+       theta: mean 0.000 sd 1.000 | bar: mean 0.000 sd 1.000
+
+[pipe] 2/6 scorer
+       user-skill matrix (15556, 234), nnz 334,349 | sibling matrix nnz 3,030
+
+[pipe] 3/6 L0 graph communities
+[cluster] tripartite graph: 25,313 nodes (15,556 users + 9,523 jobs + 234 skills), 315,818 edges
+[cluster] Leiden: 136 communities, modularity 0.2312
+[cluster] Louvain (baseline): 137 communities
+ method  communities  disconnected  disconnected_pct  largest_share  seconds
+ Leiden          136             0               0.0         0.2560      1.6
+Louvain          137             0               0.0         0.2048      2.8
+
+[pipe] 4/6 L1 micro-clusters
+[cluster] L1: 198 micro-clusters | size min 9 median 78 max 174
+               method     n  n_clusters  n_roles    ami    ari
+            Leiden L0 15489          58       41 0.0768 0.0276
+           Louvain L0 15489          59       41 0.0706 0.0455
+Leiden L0 + KMeans L1 15489         198       41 0.0984 0.0070
+   KMeans only (flat) 15489         200       41 0.0917 0.0066
+
+[pipe] 5/6 pools and K sweep
+[pools] exhaustive top-20 for 150 users in 1.6s (11 ms/user)
+[pools] K=  49  best pool_recall@20=0.726  build 0.6s
+[pools] K=  98  best pool_recall@20=0.805  build 0.9s
+[pools] K= 198  best pool_recall@20=0.827  build 1.9s
+[pools] K= 405  best pool_recall@20=0.862  build 4.6s
+[pools] K= 796  best pool_recall@20=0.888  build 9.3s
+[pools] pool_size=  250  recall=0.713  scans 7.9% of corpus
+[pools] pool_size=  500  recall=0.827  scans 15.8% of corpus
+[pools] pool_size= 1000  recall=0.920  scans 31.5% of corpus
+[pools] pool_size= 1500  recall=0.957  scans 47.3% of corpus
+[pools] pool_size= 2000  recall=0.976  scans 63.0% of corpus
+[pools] pool_size= 3000  recall=0.991  scans 94.5% of corpus
+[pools] 198 pools x 500 jobs in 2.2s (91 clusters/s)
+       ablation: {'n_users': 150, 'top20_overlap': 0.8267, 'score_retained': 0.9929}
+
+[pipe] 6/6 evaluation against held-out labels
+       OrgSize AUC 0.7064 (baseline 0.5, n=10631)
+       theta sanity: {'compensation': {'n': 10475, 'spearman': 0.2721}, 'professional years': {'n': 14674, 'spearman': 0.4474}}
+
+          users  mean_theta  mean_bar_of_recs  offset   safe  target  stretch  pct_at_or_above  monotonic_ok
+tier                                                                                                        
+beginner     48      -1.144            -1.390  -0.246  6.833  10.292    2.875            0.510          True
+average      66      -0.020            -0.243  -0.224  5.000  11.000    4.000            0.482          True
+strong       36       1.072             0.961  -0.111  3.000  10.000    7.000            0.556          True
+
+[pipe] done in 57s -> results/
