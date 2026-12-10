@@ -1,0 +1,10 @@
+pandas>=2.2.3
+numpy>=1.26.4
+scikit-learn>=1.7.0
+scipy>=1.15.2
+pydantic>=2.9.2
+pyarrow>=23.0.0
+networkx>=3.6.1
+python-igraph>=1.0.0
+leidenalg>=0.12.0
+matplotlib>=3.10.0
